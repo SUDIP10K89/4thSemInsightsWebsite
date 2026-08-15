@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4th Semester Insights — Computer Engineering</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:      #140f0f;   /* near-black ground */
+    --maroon:   #711523;   /* deep red, base */
+    --brick:    #9c1f28;   /* brighter red, active */
+    --mustard:  #c8962f;   /* gold trim */
+    --bone:     #ece1ce;   /* ivory text */
+    --bone-dim: #b7a992;
+  }
+
+  body{
+    background: var(--ink);
+    font-family: 'Work Sans', sans-serif;
+    color: var(--bone);
+  }
+
+  .font-display{
+    font-family: 'Yatra One', cursive;
+  }
+
+  /* dhaka-inspired woven border: hard-stop stripes, no blending */
+  .dhaka-band{
+    height: 14px;
+    background-image: repeating-linear-gradient(
+      45deg,
+      var(--mustard) 0px, var(--mustard) 6px,
+      var(--maroon) 6px, var(--maroon) 12px,
+      var(--ink) 12px, var(--ink) 18px,
+      var(--maroon) 18px, var(--maroon) 24px
+    );
+    background-color: var(--ink);
+  }
+
+  .dhaka-band-thin{
+    height: 6px;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      var(--mustard) 0px, var(--mustard) 4px,
+      var(--ink) 4px, var(--ink) 8px
+    );
+  }
+
+  .card{
+    background: var(--maroon);
+    border-left: 6px solid var(--mustard);
+  }
+
+  .card:hover{
+    background: var(--brick);
+  }
+
+  .card:focus-visible{
+    outline: 3px solid var(--mustard);
+    outline-offset: 2px;
+  }
+
+  .diamond{
+    width: 9px;
+    height: 9px;
+    background: var(--mustard);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <div class="dhaka-band"></div>
+
+  <main class="flex-1 w-full max-w-2xl mx-auto px-5 py-14 sm:py-16">
+
+    <header class="mb-12 text-center">
+      <p class="uppercase tracking-[0.35em] text-xs text-[var(--mustard)] mb-3">Sem IV &middot; Computer Engineering</p>
+      <h1 class="font-display text-4xl sm:text-5xl text-[var(--bone)] mb-3">Insights Library</h1>
+      <div class="flex items-center justify-center gap-3 mt-4">
+        <span class="diamond"></span>
+        <span class="h-px w-16 bg-[var(--mustard)]"></span>
+        <span class="diamond"></span>
+      </div>
+    </header>
+
+    <ul class="flex flex-col gap-4">
+
+      <li>
+        <a href="https://cavestudy.com/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://cavestudy.com/wp-content/uploads/2023/10/Insights-on-Instrumentation-System-I.pdf&attachment_id=6487&dButton=false&pButton=false&oButton=false&sButton=true&editButtons=true&v=3.0.4&_wpnonce=c4a2de1583#zoom=auto&pagemode=none"
+           target="_blank" rel="noopener"
+           class="card flex items-center justify-between px-6 py-5 transition-colors duration-150">
+          <span class="text-lg font-medium tracking-wide">Instrumentation I</span>
+          <span class="text-[var(--mustard)] text-xl">&#8250;</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://cavestudy.com/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://cavestudy.com/wp-content/uploads/2025/09/Insights_on_Instrumentation_II_1680186453982.pdf&attachment_id=14286&dButton=false&pButton=false&oButton=false&sButton=true&editButtons=true&v=3.0.4&_wpnonce=c4a2de1583#zoom=auto&pagemode=none"
+           target="_blank" rel="noopener"
+           class="card flex items-center justify-between px-6 py-5 transition-colors duration-150">
+          <span class="text-lg font-medium tracking-wide">Instrumentation II</span>
+          <span class="text-[var(--mustard)] text-xl">&#8250;</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://cavestudy.com/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://cavestudy.com/wp-content/uploads/2025/08/DataCommunication_Manual.pdf&attachment_id=14044&dButton=false&pButton=false&oButton=false&sButton=true&editButtons=true&v=3.0.4&_wpnonce=c4a2de1583#zoom=auto&pagemode=none"
+           target="_blank" rel="noopener"
+           class="card flex items-center justify-between px-6 py-5 transition-colors duration-150">
+          <span class="text-lg font-medium tracking-wide">Data Communication</span>
+          <span class="text-[var(--mustard)] text-xl">&#8250;</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://cavestudy.com/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://cavestudy.com/wp-content/uploads/2023/10/Insights-On-DSA.pdf&attachment_id=6541&dButton=false&pButton=false&oButton=false&sButton=true&editButtons=true&v=3.0.4&_wpnonce=c4a2de1583#zoom=auto&pagemode=none"
+           target="_blank" rel="noopener"
+           class="card flex items-center justify-between px-6 py-5 transition-colors duration-150">
+          <span class="text-lg font-medium tracking-wide">DSA</span>
+          <span class="text-[var(--mustard)] text-xl">&#8250;</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://drive.google.com/file/d/1PDTYQj5hrTP0V5gTLOCV7u_MqO3c4LCL/view"
+           target="_blank" rel="noopener"
+           class="card flex items-center justify-between px-6 py-5 transition-colors duration-150">
+          <span class="text-lg font-medium tracking-wide">Numerical Method</span>
+          <span class="text-[var(--mustard)] text-xl">&#8250;</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://cavestudy.com/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://cavestudy.com/wp-content/uploads/2023/09/Em-Insight-6th-edition-1.pdf&attachment_id=5781&dButton=false&pButton=false&oButton=false&sButton=true&editButtons=true&v=3.0.4&_wpnonce=c4a2de1583#zoom=auto&pagemode=none"
+           target="_blank" rel="noopener"
+           class="card flex items-center justify-between px-6 py-5 transition-colors duration-150">
+          <span class="text-lg font-medium tracking-wide">EM</span>
+          <span class="text-[var(--mustard)] text-xl">&#8250;</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://cavestudy.com/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?file=https://cavestudy.com/wp-content/uploads/2024/11/Insights-on-Operating-System_compressed.pdf&attachment_id=10151&dButton=true&pButton=false&oButton=false&sButton=true&editButtons=true&v=3.0.4&_wpnonce=c4a2de1583#zoom=auto&pagemode=none"
+           target="_blank" rel="noopener"
+           class="card flex items-center justify-between px-6 py-5 transition-colors duration-150">
+          <span class="text-lg font-medium tracking-wide">OS</span>
+          <span class="text-[var(--mustard)] text-xl">&#8250;</span>
+        </a>
+      </li>
+
+    </ul>
+
+    <p class="text-center text-xs text-[var(--bone-dim)] tracking-wide mt-12">Tap a subject to open its insight PDF</p>
+
+  </main>
+
+  <div class="dhaka-band-thin"></div>
+  <div class="dhaka-band"></div>
+
+</body>
+</html>
